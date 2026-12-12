@@ -5,7 +5,7 @@ Start at the [repository navigation](aic-website-documentation.md) and follow th
 ## Product Assistant
 
 Follow [Product Assistant](product-assistant-documentation.md) for the installed skills and their scope.
-Find the intended behavior in [central AIC requirements](https://github.com/Tobias-Oberpaul/ai-companion/blob/codex/project-structure/docs/requirements-documentation.md). Find the implementation
+Find the intended behavior in [central AIC requirements](https://github.com/Tobias-Oberpaul/ai-companion/blob/main/docs/requirements-documentation.md). Find the implementation
 and its dependencies through [local documentation](site/README.md). For material
 alternatives or rationale, start with the owning document and follow its linked
 decision record when available. Access to the central requirements requires access
